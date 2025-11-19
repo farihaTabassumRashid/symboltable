@@ -1,0 +1,10 @@
+
+
+int main() {
+    int x, y;   
+    x = 5;      
+    cout << "hello world";  
+    return 0;   
+}
+
+

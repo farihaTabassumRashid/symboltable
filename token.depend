@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1763540159 source:c:\users\sayem\onedrive\desktop\token\token\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+	<vector>
+	<cctype>
+
